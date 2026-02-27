@@ -1,0 +1,22 @@
+.footer-section h2 {
+    color: yellow;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;   /* bullets remove */
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #9c46d9;
+}
+
+.footer-section ul li a:hover {
+    color: #3776eb;
+}
